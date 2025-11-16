@@ -1,6 +1,7 @@
-Kajola Ijesa
+# Kajola Ijesa
 
 Kajola Ijesa is a cultural and heritage-focused web platform celebrating the history, traditions, and festivities of Ijesa people. The platform provides users with detailed insights into the monarchy, chiefs, oriki, events, and community initiatives, along with opportunities for donations and engagement.
+## Developed by Muideen Akinroye
 
 🌟 Features
 
@@ -50,7 +51,7 @@ Kajola-Ijesa/
 
 Clone the repository:
 
-git clone https://github.com/yourusername/kajola-ijesa.git
+git clone https://github.com/codewithmuideen/kajola
 cd kajola-ijesa
 
 
@@ -79,7 +80,7 @@ Add or update pages in pages/ for new sections like festivals, product sales, or
 
 Website Owner / Project Lead: [Your Name]
 
-Email: your.email@example.com
+Email: muideen-akinroye@aptech.ng
 
 Contributions are welcome! Feel free to open issues or submit pull requests.
 
